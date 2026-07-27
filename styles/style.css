@@ -18,3 +18,20 @@
     --color-jedi2:#43A047 ;
 }
 
+body {
+    background: var(--color-de-fondo);
+    font-family:"Orbitron", sans-serif;
+}
+
+header{
+    background:var(--color-de-fondo-secundario);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.header .titulo {
+    color: var(--color-de-titulos);
+    padding-top: 20px;
+}
+
