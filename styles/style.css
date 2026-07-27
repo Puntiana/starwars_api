@@ -35,3 +35,80 @@ header{
     padding-top: 20px;
 }
 
+.local-nav{
+    padding: 30px;
+    border-bottom: var(--color-detalles) 1px solid;
+
+}
+
+.local-nav ul{
+    justify-content: space-around;
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+}
+
+.local-nav li{
+     color: var(--color-de-texto);
+     text-decoration: none;
+     
+}
+
+.local-nav li:hover{
+    color: #FFD54A;
+}
+
+
+.search-container{
+    width: min(95%, 1200px);
+    margin: 40px auto;
+    background: var(--color-de-tarjetas);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    padding: 18px 20px;
+}
+
+.search-input{
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #0f0f0f;
+    color: var(--color-de-titulos);
+    font-size: 1rem;
+    font-family: "Orbitron", sans-serif;
+    font-weight: 400;
+    padding: 10px 0;
+}
+
+.search-input::placeholder{
+    color: var(--color-de-texto);
+}
+
+.search-button{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: 25px;
+    background: transparent;
+    border: none;
+    color: var(--color-de-titulos);
+    cursor: pointer;
+    font-family: "Orbitron", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.search-button:hover{
+    color: #FFD54A;
+}
+
+.icon{
+    font-size: 2rem;
+}
+
+.text{
+    letter-spacing: 1px;
+}
