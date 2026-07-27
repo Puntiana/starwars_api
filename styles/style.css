@@ -55,7 +55,7 @@ header{
 }
 
 .local-nav li:hover{
-    color: #FFD54A;
+    color:var(--color-de-enlace);
 }
 
 
@@ -102,7 +102,7 @@ header{
 }
 
 .search-button:hover{
-    color: #FFD54A;
+    color: var(--color-de-enlace);
 }
 
 .icon{
@@ -111,4 +111,82 @@ header{
 
 .text{
     letter-spacing: 1px;
+}
+
+.personajes{
+    display: flex;
+    flex-direction: column;
+}
+
+.personajes .header-personajes{
+    color: var(--color-de-titulos);
+    font-weight: 400;
+    border-bottom: var(--color-detalles) 1px solid;
+    padding-bottom: 4px;
+}
+
+.cards{
+    width: min(1400px, 95%);
+    margin: 50px auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 24px;
+}
+
+.card{
+    width: 260px;
+    background: var(--color-de-fondo);
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    transition: .35s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content{
+    height: 160px;
+    background: var(--color-de-fondo-secundario);
+    padding: 20px;
+    position: relative;
+}
+
+/* Línea superior */
+
+.indicator{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-bottom:25px;
+
+}
+
+.line{
+    width:30px;
+    height:4px;
+    background: var(--color-detalles);
+    border-radius:30px;
+}
+
+.dot{
+    width:6px;
+    height:6px;
+    border-radius:50%;
+    background: var(--color-detalles);
+}
+
+.card h3{
+    color: var(--color-de-texto);
+    font-size:1rem;
+    font-weight:700;
 }
