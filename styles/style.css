@@ -1,1 +1,20 @@
 @import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;700&family=Orbitron:wght@400;500;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-de-fondo: #0B0F19 ;
+    --color-de-fondo-secundario: #141A2E ;
+    --color-de-tarjetas: #232B3E;
+    --color-de-titulos: #F4F7FB;
+    --color-de-enlace: #FFD54A ;
+    --color-de-texto: #AEB7C5 ;
+    --color-detalles: #4B556B ;
+    --color-jedi: #3FA9F5 ;
+    --color-jedi2:#43A047 ;
+}
+
