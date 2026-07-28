@@ -118,7 +118,7 @@ header{
     flex-direction: column;
 }
 
-.personajes .header-personajes{
+.header-personajes{
     color: var(--color-de-titulos);
     font-weight: 400;
     border-bottom: var(--color-detalles) 1px solid;
