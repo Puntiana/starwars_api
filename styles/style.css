@@ -30,6 +30,10 @@ header{
     justify-content: space-between;
 }
 
+a {
+    text-decoration: none;
+}
+
 .header .titulo {
     color: var(--color-de-titulos);
     padding-top: 20px;
