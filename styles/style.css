@@ -176,24 +176,29 @@ header{
 /*Tarjetas individuales*/
 .card{
     width: 260px;
+    height:320px;
     flex: 0 0 260px; 
     background: var(--color-de-fondo);
     border-radius: 16px;
     overflow: hidden;
     position: relative;
     transition: .35s;
+    perspective: 1000px;
+    transform-style: preserve-3d;
+
 }
 
 .card:hover{
     transform: translateY(-10px);
 }
 
-.card img{
+.card-front img{
     width: 100%;
     height: 160px;
     object-fit: cover;
     display: block;
 }
+
 
 .card-content{
     height: 160px;
@@ -202,9 +207,28 @@ header{
     position: relative;
 }
 
-/* Informacion las tarjetas */
+.card-face {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  backface-visibility: hidden;
+  transition: transform 0.6s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 
-.indicator{
+.card-front{
+    transform:rotateY(0deg);
+}
+
+.card-back{
+    transform:rotateY(180deg);
+}
+
+/* Informacion las tarjetas frente */
+
+.card-front .indicator{
     display:flex;
     align-items:center;
     gap:8px;
@@ -212,14 +236,14 @@ header{
 
 }
 
-.line{
+.card-front .line{
     width:30px;
     height:4px;
     background: var(--color-detalles);
     border-radius:30px;
 }
 
-.dot{
+.card-front .dot{
     width:6px;
     height:6px;
     border-radius:50%;
@@ -234,10 +258,10 @@ header{
 
 /*Voltear tarjeta*/
 
-.card.is-flipped .front {
-  transform: rotateY(180deg);
+.card.is-flipped .card-front{
+    transform:rotateY(180deg);
 }
 
-.card.is-flipped .back {
-  transform: rotateY(0deg);
+.card.is-flipped .card-back{
+    transform:rotateY(360deg);
 }
