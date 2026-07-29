@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Librería de Star Wars</title>
     <link rel="stylesheet" href="./styles/style.css">
+    <script src="./javascript/script.js"></script>
 
 </head>
 <body>
@@ -18,9 +19,9 @@
             <ul class="header__nav">
                 <li>Inicio</li>
                 <li><a href="./personajes.html">Personajes</a></li>
-                <li>Planetas</li>
-                <li>Droids</li>
-                <li>Naves</li>
+                <li><a href="#">Planetas</a></li>
+                <li><a href="#">Droids</a></li>
+                <li><a href="#">Naves</a></li>
             </ul>
         </section>
         <div class="search-container">
@@ -37,7 +38,8 @@
             </div>
             <section class="cards">
                 <div class="card">
-                    <img src="./images/fotos personajes/Anakin.jpeg" alt="" class="imagen">
+                    <div class="front">
+                        <img src="./images/fotos personajes/Anakin.jpeg" alt="" class="imagen">
                     <div class="card-content">
                         <div class="indicator">
                             <span class="line"></span>
@@ -45,6 +47,13 @@
                         </div>
                         <h3>Anakin Skywalker</h3>
                     </div>
+                    <div class="back">
+                        <h3>Nombre: Anakin Skywalker</h3>
+                        <h3>Planeta de origen: Tatooine</h3>
+                        <h3>Aparece en: </h3>
+                    </div>
+                </div>
+                    
                 </div>
                 <div class="card">
                     <img src="./images/fotos personajes/ashoka.jpeg" alt="" class="imagen">

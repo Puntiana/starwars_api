@@ -21,6 +21,7 @@
 body {
     background: var(--color-de-fondo);
     font-family:"Orbitron", sans-serif;
+    padding: 10px;
 }
 
 header{
@@ -30,8 +31,8 @@ header{
     justify-content: space-between;
 }
 
-a {
-    text-decoration: none;
+.header img{
+    padding: 5px;
 }
 
 .header .titulo {
@@ -43,6 +44,11 @@ a {
     padding: 30px;
     border-bottom: var(--color-detalles) 1px solid;
 
+}
+
+.header__nav a {
+    text-decoration: none;
+    color: inherit;
 }
 
 .local-nav ul{
@@ -116,7 +122,7 @@ a {
 .text{
     letter-spacing: 1px;
 }
-
+/*Seccion de personajes*/
 .personajes{
     display: flex;
     flex-direction: column;
@@ -147,7 +153,7 @@ a {
     color: var(--color-de-enlace);
 }
 
-
+/*Tarjetas*/
 .cards{
     width: 100%;
     display: flex;
@@ -167,7 +173,7 @@ a {
 .cards{
     scrollbar-width: none; /* Firefox */
 }
-
+/*Tarjetas individuales*/
 .card{
     width: 260px;
     flex: 0 0 260px; 
@@ -196,7 +202,7 @@ a {
     position: relative;
 }
 
-/* Línea superior */
+/* Informacion las tarjetas */
 
 .indicator{
     display:flex;
@@ -224,4 +230,14 @@ a {
     color: var(--color-de-texto);
     font-size:1rem;
     font-weight:700;
+}
+
+/*Voltear tarjeta*/
+
+.card.is-flipped .front {
+  transform: rotateY(180deg);
+}
+
+.card.is-flipped .back {
+  transform: rotateY(0deg);
 }

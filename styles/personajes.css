@@ -21,6 +21,7 @@
 body {
     background: var(--color-de-fondo);
     font-family:"Orbitron", sans-serif;
+    padding: 10px;
 }
 
 header{
@@ -35,10 +36,19 @@ header{
     padding-top: 20px;
 }
 
+.header img{
+    padding: 5px;
+}
+
 .local-nav{
     padding: 30px;
     border-bottom: var(--color-detalles) 1px solid;
 
+}
+
+.header__nav a {
+    text-decoration: none;
+    color: inherit;
 }
 
 .local-nav ul{
@@ -113,11 +123,6 @@ header{
     letter-spacing: 1px;
 }
 
-.personajes{
-    display: flex;
-    flex-direction: column;
-}
-
 .header-personajes{
     color: var(--color-de-titulos);
     font-weight: 400;
@@ -143,26 +148,36 @@ header{
     color: var(--color-de-enlace);
 }
 
+/* Seccion de tarjetas */
+.personajes{
+    display: flex;
+    flex-direction: row;
+}
+
+/* Menu aside */
+
+.nav-aside{
+    border-right: var(--color-detalles) 1px solid;
+    color: var(--color-de-texto);
+    width: 300px;
+    justify-content: center;
+    padding: 15px;
+}
+
+.nav-aside ul{
+    list-style-type: none;
+    justify-content: center;
+}
 
 .cards{
     width: 100%;
     display: flex;
     gap: 24px;
-    overflow-x: auto;
-    overflow-y: hidden;
     padding: 20px;
     justify-content: flex-start;
-    flex-wrap: nowrap;
-    scroll-behavior: smooth;
+    flex-wrap: wrap;
 }
 
-.cards::-webkit-scrollbar{
-    display: none;
-}
-
-.cards{
-    scrollbar-width: none; /* Firefox */
-}
 
 .card{
     width: 260px;
