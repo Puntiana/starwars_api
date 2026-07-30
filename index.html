@@ -3,9 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Librería de Star Wars</title>
     <link rel="stylesheet" href="./styles/style.css">
-
 </head>
 <body>
     <header class="header">
@@ -17,10 +16,10 @@
         <section class="local-nav">
             <ul class="header__nav">
                 <li>Inicio</li>
-                <li>Personajes</li>
-                <li>Planetas</li>
-                <li>Droids</li>
-                <li>Naves</li>
+                <li><a href="./personajes.html">Personajes</a></li>
+                <li><a href="#">Planetas</a></li>
+                <li><a href="#">Droids</a></li>
+                <li><a href="#">Naves</a></li>
             </ul>
         </section>
         <div class="search-container">
@@ -33,72 +32,12 @@
         <div class="personajes">
             <div class="header-personajes">
                 <h2 class="tiulo">Librería | Personajes</h2>
-                <a href="#">Ver más</a>
+                <a href="./personajes.html">Ver más</a>
             </div>
-            <section class="cards">
-                <div class="card">
-                    <img src="./images/fotos personajes/Anakin.jpeg" alt="" class="imagen">
-                    <div class="card-content">
-                        <div class="indicator">
-                            <span class="line"></span>
-                            <span class="dot"></span>
-                        </div>
-                        <h3>Anakin Skywalker</h3>
-                    </div>
-                </div>
-                <div class="card">
-                    <img src="./images/fotos personajes/ashoka.jpeg" alt="" class="imagen">
-                    <div class="card-content">
-                        <div class="indicator">
-                            <span class="line"></span>
-                            <span class="dot"></span>
-                        </div>
-                        <h3>Ashoka</h3>
-                    </div>
-                </div>
-                <div class="card">
-                    <img src="./images/fotos personajes/Padme.jpeg" alt="" class="imagen">
-                    <div class="card-content">
-                        <div class="indicator">
-                            <span class="line"></span>
-                            <span class="dot"></span>
-                        </div>
-                        <h3>Padme Amidala</h3>
-                    </div>
-                </div>
-                <div class="card">
-                    <img src="./images/fotos personajes/qui gon.jpeg" alt="" class="imagen">
-                    <div class="card-content">
-                        <div class="indicator">
-                            <span class="line"></span>
-                            <span class="dot"></span>
-                        </div>
-                        <h3>Qui-Gon Jinn</h3>
-                    </div>
-                </div>
-                 <div class="card">
-                    <img src="./images/fotos personajes/Obiwan.jpeg" alt="" class="imagen">
-                    <div class="card-content">
-                        <div class="indicator">
-                            <span class="line"></span>
-                            <span class="dot"></span>
-                        </div>
-                        <h3>Obi Wan Kenobi</h3>
-                    </div>
-                </div>
-                 <div class="card">
-                    <img src="./images/fotos personajes/yoda.jpeg" alt="" class="imagen">
-                    <div class="card-content">
-                        <div class="indicator">
-                            <span class="line"></span>
-                            <span class="dot"></span>
-                        </div>
-                        <h3>Yoda</h3>
-                    </div>
-                </div>
+            <section class="cards" id="cards">
             </section>
         </div>
-
     </main>
+<script src="./javascript/script.js"></script>
 </body>
 </html>
