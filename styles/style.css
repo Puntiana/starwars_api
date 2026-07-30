@@ -177,6 +177,7 @@ header{
 .card{
     width: 260px;
     height:320px;
+    flex: 0 0 260px;
     display: flex;
     flex-direction: column;    
     background: var(--color-de-fondo);
