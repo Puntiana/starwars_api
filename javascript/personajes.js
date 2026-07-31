@@ -3,10 +3,12 @@ const url = "https://swapi.info/api/people"
 //Enlace del API
 
 const contenedor = document.getElementById("cards");
-async function ObtenerPersonajes() {
-    try{
-        const respuesta = await fetch(url)
-        const personajes = await respuesta.json();
+const buscador = document.querySelector(".search-input");
+let biblioteca = [];
+
+function mostrarTarjetas(personajes) {
+        contenedor.innerHTML = "";
+
         personajes.forEach(personaje => {
             const card = document.createElement("div");
             card.classList.add("card")
@@ -25,23 +27,36 @@ async function ObtenerPersonajes() {
                     </div>
                     <div class="card-face card-back">
                         <div class="card-content">
-                            <h3>Altura:</h3>
+                            <h3>Height:</h3>
                             <p>${personaje.height}cm</p>
-                            <h3>Peso:</h3><p>${personaje.mass}kg</p>
-                            <h3>Género:</h3><p>${personaje.gender}</p>
-                            <h3>Nacimiento:</h3><p>${personaje.birth_year}</p>
+                            <h3>Weigth:</h3><p>${personaje.mass}kg</p>
+                            <h3>Gender:</h3><p>${personaje.gender}</p>
+                            <h3>Birth Date:</h3><p>${personaje.birth_year}</p>
                         </div>
                     </div>
                     `;
             contenedor.appendChild(card);
-        });
-        console.log(personajes)
-    }catch(error){
-        console.log(error);
+        });}
+
+async function ObtenerPersonajes(){
+    try {
+    const respuesta = await fetch(url);
+    biblioteca = await respuesta.json();
+    mostrarTarjetas(biblioteca);
+    } catch(error){
+            console.error(error);
     }
 }
 
+buscador.addEventListener("input", () => {
+
+    const texto = buscador.value.toLowerCase().trim();
+
+    const resultado = biblioteca.filter(personaje =>
+        personaje.name.toLowerCase().includes(texto)
+    );
+
+    mostrarTarjetas(resultado);
+
+});
 ObtenerPersonajes();
-
-
-

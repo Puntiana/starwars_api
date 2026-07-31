@@ -256,6 +256,9 @@ header{
     font-size:1rem;
     font-weight:700;
 }
+.card p{
+    color: var(--color-jedi);
+}
 
 /*Voltear tarjeta*/
 
