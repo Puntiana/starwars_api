@@ -127,9 +127,10 @@ header{
     color: var(--color-de-titulos);
     background: var(--color-de-tarjetas);
     border-radius: 12px;
-    align-items: center;
+    justify-content: space-evenly;
     padding: 18px 18px ;
     margin: 20px auto;
+    align-items: center;
 }
 
 .text{

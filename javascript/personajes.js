@@ -4,6 +4,7 @@ const url = "https://swapi.info/api/people"
 
 const contenedor = document.getElementById("cards");
 const buscador = document.querySelector(".search-input");
+const orden = document.getElementById("order")
 let biblioteca = [];
 
 function mostrarTarjetas(personajes) {
@@ -60,3 +61,21 @@ buscador.addEventListener("input", () => {
 
 });
 ObtenerPersonajes();
+
+//funcionalidad de sort en el area de busqueda
+
+orden.addEventListener("change", () =>{
+    const personajesOrden = [...biblioteca];
+    if (orden.value === "down") {
+        personajesOrden.sort((a, b)=>
+        a.name.localeCompare(b.name));
+    } else {
+        personajesOrden.sort((a, b)=>
+        b.name.localeCompare(a.name))
+    }
+    const texto = buscador.value.toLowerCase().trim();
+    const resultado = personajesOrden.filter(personaje =>
+        personaje.name.toLowerCase().includes(texto)
+    );
+    mostrarTarjetas(resultado)
+})
