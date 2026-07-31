@@ -30,9 +30,9 @@ async function ObtenerPersonajes() {
                         <div class="card-content">
                             <h3>Altura:</h3>
                             <p>${personaje.height}cm</p>
-                            <h3>Peso:</h3><p>${personaje.mass}kg</p>
-                            <h3>Género:</h3><p>${personaje.gender}</p>
-                            <h3>Nacimiento:</h3><p>${personaje.birth_year}</p>
+                            <h3>Weight:</h3><p>${personaje.mass}kg</p>
+                            <h3>Gender:</h3><p>${personaje.gender}</p>
+                            <h3>Birth Date:</h3><p>${personaje.birth_year}</p>
                         </div>
                     </div>
                     `;

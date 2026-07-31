@@ -263,6 +263,10 @@ header{
     font-weight:700;
 }
 
+.card p{
+    color: var(--color-jedi);
+}
+
 /*Voltear tarjeta*/
 
 .card.is-flipped .card-front{
